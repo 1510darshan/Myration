@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboard"
+        android:title="@string/dashboard"
+        android:icon="@drawable/baseline_dashboard_24"/>
+    <item
+            android:id="@+id/beneficiary"
+            android:title="@string/beneficiary"
+            android:icon="@drawable/baseline_group_24"/>
+    <item
+            android:id="@+id/inventory"
+            android:title="@string/inventory"
+            android:icon="@drawable/inventory"/>
+    <item
+            android:id="@+id/report"
+            android:title="@string/report"
+            android:icon="@drawable/report"/>
+
+
+</menu>

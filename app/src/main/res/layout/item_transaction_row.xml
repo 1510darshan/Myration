@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item_transaction_row.xml - Transaction item row for confirmation screen -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvTransactionItemName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Rice"
+        android:textSize="15sp"
+        android:textColor="@android:color/black"
+        tools:text="Rice"/>
+
+    <TextView
+        android:id="@+id/tvTransactionQuantity"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="18kg"
+        android:textSize="15sp"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        tools:text="18kg"/>
+
+    <TextView
+        android:id="@+id/tvTransactionStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Completed"
+        android:textSize="15sp"
+        android:textColor="#4CAF50"
+        android:gravity="end"
+        tools:text="Completed"/>
+
+</LinearLayout>

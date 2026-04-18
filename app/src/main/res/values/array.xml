@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="filter_options">
+        <item>All Beneficiaries</item>
+        <item>Distributed</item>
+        <item>Pending</item>
+        <item>Sort by Name (A-Z)</item>
+        <item>Sort by Name (Z-A)</item>
+        <item>Sort by Date (Newest)</item>
+        <item>Sort by Date (Oldest)</item>
+    </string-array>
+
+    <string-array name="date_range_options">
+        <item>Last 7 Days</item>
+        <item>Last 30 Days</item>
+        <item>Last 3 Months</item>
+        <item>Last 6 Months</item>
+        <item>Last Year</item>
+        <item>All Time</item>
+        <item>Custom Range</item>
+    </string-array>
+
+    <string-array name="category_options">
+        <item>APL (Above Poverty Line)</item>
+        <item>BPL (Below Poverty Line)</item>
+        <item>PHH (Priority Household)</item>
+        <item>AY (Antyodaya)</item>
+    </string-array>
+
+    <string-array name="beneficiary_category">
+        <item>APL</item>
+        <item>BPL</item>
+        <item>PHH</item>
+        <item>AY (Antyodaya)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- quantity_input_background.xml - Background for quantity input with highlight -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Orange border (highlighted) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFA726"/>
+            <corners android:radius="6dp"/>
+        </shape>
+    </item>
+
+    <!-- White background -->
+    <item
+        android:bottom="2dp"
+        android:left="2dp"
+        android:right="2dp"
+        android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white"/>
+            <corners android:radius="4dp"/>
+        </shape>
+    </item>
+
+</layer-list>

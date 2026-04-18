@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyRation">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".EditCustomer"
+            android:exported="false" />
+        <activity
+            android:name=".AddCustomer"
+            android:exported="false" />
+        <activity
+            android:name=".customer_profile"
+            android:exported="false" />
+        <activity
+            android:name=".UpdateStock"
+            android:exported="false"
+            android:theme="@style/Theme.MyRation" />
+
+        <activity
+            android:name=".AddRationItem"
+            android:label="Add New Ration Item"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".UpdateStock">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".UpdateStock" />
+        </activity>
+
+        <activity
+            android:name=".NewDistribution"
+            android:label="New Distribution"
+            android:parentActivityName=".customer_profile"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".DistributionConfirmation"
+            android:label="Distribution Confirmation"
+            android:parentActivityName=".customer_profile"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".BottomNavigation"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
